@@ -65,6 +65,13 @@ Responsive storefront for discovering fashion products and curated travel, Hajj,
 **Technologies:** React, React Router, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, Cloudinary, JWT  
 **Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/s4) · [Live Demo](https://s4-coral.vercel.app/)
 
+### Zayra
+
+Fashion e-commerce platform with a responsive React storefront, product collections, SEO-friendly product pages, blogs, and a protected admin dashboard for managing products and media.
+
+**Technologies:** React, TypeScript, Vite, Tailwind CSS, React Router, Node.js, Express, MongoDB, Mongoose, Cloudinary, JWT  
+**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/zayra) · [Live Demo](https://zayra-iota.vercel.app/)
+
 ---
 
 
