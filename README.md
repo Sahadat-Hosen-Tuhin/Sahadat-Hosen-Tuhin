@@ -72,6 +72,13 @@ Fashion e-commerce platform with a responsive React storefront, product collecti
 **Technologies:** React, TypeScript, Vite, Tailwind CSS, React Router, Node.js, Express, MongoDB, Mongoose, Cloudinary, JWT  
 **Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/zayra) · [Live Demo](https://zayra-iota.vercel.app/)
 
+### EstateFlow
+
+Real-estate discovery platform with a responsive landing page, property search and category filters, featured listings, lifestyle guides, testimonials, and contact form.
+
+**Technologies:** React, TypeScript, Vite, Tailwind CSS
+**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/estateflow) · [Live Demo](https://estateflow-coral.vercel.app/)
+
 ---
 
 
