@@ -44,41 +44,78 @@
 
 ## 🏆 Featured Projects
 
-### CorpTalk
+### 💬 CorpTalk — Team Chat & Video Calls
 
-Full-stack chat and calling app with direct and group messaging, media sharing, voice/video calls, and scheduled meetings.
+> Live: [corp-talk-lake.vercel.app](https://corp-talk-lake.vercel.app) · Code: [GitHub](https://github.com/Sahadat-Hosen-Tuhin/CorpTalk)
 
-**Technologies:** React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Socket.IO, WebRTC, LiveKit, Cloudinary  
-**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/CorpTalk) · [Live Demo](https://corp-talk-lake.vercel.app)
+CorpTalk lets teams move from a quick message to a group discussion or video call without switching apps.
 
-### Maison Bistro
+**Highlights:**
 
-Restaurant management platform with role-based dashboards for menus, orders, reservations, billing, inventory, and staff workflows.
+- Send direct messages or start a group conversation
+- Share media in chats
+- Make voice and video calls or schedule meetings
+- Tech: `React` · `Vite` · `Tailwind CSS` · `Node.js` · `Express.js` · `MongoDB` · `Socket.IO` · `WebRTC` · `LiveKit` · `Cloudinary`
 
-**Technologies:** React, Vite, Tailwind CSS, Zustand, Node.js, Express.js, MongoDB, JWT  
-**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/maisonbistro) · [Live Demo](https://maisonbistro.vercel.app)
+---
 
-### S4 Style & Journeys
+### 🏡 EstateFlow — Real Estate Discovery Platform
 
-Responsive storefront for discovering fashion products and curated travel, Hajj, and Umrah packages, with customer enquiries and a protected management dashboard.
+> Live: [estateflow-coral.vercel.app](https://estateflow-coral.vercel.app/) · Code: [GitHub](https://github.com/Sahadat-Hosen-Tuhin/estateflow)
 
-**Technologies:** React, React Router, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, Cloudinary, JWT  
-**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/s4) · [Live Demo](https://s4-coral.vercel.app/)
+EstateFlow helps people narrow their property search by category, explore featured listings, and get in touch when a home catches their eye.
 
-### Zayra
+**Highlights:**
 
-Fashion e-commerce platform with a responsive React storefront, product collections, SEO-friendly product pages, blogs, and a protected admin dashboard for managing products and media.
+- Filter properties by category
+- Read lifestyle guides and client testimonials
+- Send an enquiry through the contact form
+- Tech: `React` · `TypeScript` · `Vite` · `Tailwind CSS`
 
-**Technologies:** React, TypeScript, Vite, Tailwind CSS, React Router, Node.js, Express, MongoDB, Mongoose, Cloudinary, JWT  
-**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/zayra) · [Live Demo](https://zayra-iota.vercel.app/)
+---
 
-### EstateFlow
+### 🛍️ Zayra — Fashion E-Commerce Platform
 
-Real-estate discovery platform with a responsive landing page, property search and category filters, featured listings, lifestyle guides, testimonials, and contact form.
+> Live: [zayra-iota.vercel.app](https://zayra-iota.vercel.app/) · Code: [GitHub](https://github.com/Sahadat-Hosen-Tuhin/zayra)
 
-**Technologies:** React, TypeScript, Vite, Tailwind CSS
+Zayra pairs fashion articles with product collections so shoppers can find style inspiration and explore individual pieces in the same storefront.
 
-**Links:** [GitHub Repository](https://github.com/Sahadat-Hosen-Tuhin/estateflow) · [Live Demo](https://estateflow-coral.vercel.app/)
+**Highlights:**
+
+- Browse collections and SEO-friendly product pages
+- Read articles on the integrated blog
+- Manage products and media through a protected admin dashboard
+- Tech: `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `React Router` · `Node.js` · `Express` · `MongoDB` · `Mongoose` · `Cloudinary` · `JWT`
+
+---
+
+### 🍽️ Maison Bistro — Restaurant Management Platform
+
+> Live: [maisonbistro.vercel.app](https://maisonbistro.vercel.app) · Code: [GitHub](https://github.com/Sahadat-Hosen-Tuhin/maisonbistro)
+
+Maison Bistro helps restaurant staff manage service from the first reservation to the final bill, with a dashboard tailored to each role.
+
+**Highlights:**
+
+- Manage menus and track inventory
+- Handle reservations and orders
+- Manage billing and coordinate staff workflows
+- Tech: `React` · `Vite` · `Tailwind CSS` · `Zustand` · `Node.js` · `Express.js` · `MongoDB` · `JWT`
+
+---
+
+### 🧳 S4 Style & Journeys — Fashion & Travel Storefront
+
+> Live: [s4-coral.vercel.app](https://s4-coral.vercel.app/) · Code: [GitHub](https://github.com/Sahadat-Hosen-Tuhin/s4)
+
+S4 Style & Journeys gives shoppers and travelers one place to explore fashion collections, browse curated trips, and ask about Hajj and Umrah packages.
+
+**Highlights:**
+
+- Explore fashion products and curated trips, including Hajj and Umrah packages
+- Send enquiries through the storefront
+- Manage the site through a protected dashboard
+- Tech: `React` · `React Router` · `Vite` · `Tailwind CSS` · `Node.js` · `Express` · `MongoDB` · `Mongoose` · `Cloudinary` · `JWT`
 
 ---
 
