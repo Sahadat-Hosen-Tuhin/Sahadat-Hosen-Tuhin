@@ -137,7 +137,7 @@ S4 Style & Journeys gives shoppers and travelers one place to explore fashion co
 
 [![Portfolio — Visit](https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://shtuhin.vercel.app/)
 [![LinkedIn — Connect](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/shtuhin272001/)
-[![X Follow](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge%26logo=x%26logoColor=white)](https://x.com/shtuhin_)
+[![X Follow](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shtuhin_)
 [![Email — Contact](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:shtuhin272001@gmail.com)
 
 ---
